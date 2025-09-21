@@ -1,0 +1,167 @@
+:root {
+      --bs-body-bg: #FAF5EB; /* Beige */
+      --bs-textos: #006633; /* Verde textos */
+      --bs-titulos: #2F4F3A; /* Verde titulo */
+      --bs-light: #D9D9D9; /* Gris overlays */
+      
+    }
+
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #FAF5EB; /* Beige */
+    }
+
+    .navbar {
+      background-color: #fff; /* Blanco */
+      border-radius: 2rem; /* Bordes redondeados */
+      margin: 2vh auto; /* Espaciado vertical y centrado */
+      padding: 0.8rem 2rem;
+      width: 85%; /* Más ancho */
+      max-width: 90%;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #0c5029;
+    }
+
+    .navbar-nav .nav-link {
+      color: #0c5029;
+      font-size: 1.1rem;
+      margin: 0 0.8rem;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #57a639;
+    }
+
+    .navbar-toggler {
+      border: none;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 60, 40, 1%29' stroke-width='3' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+
+
+.responsive-img {
+    max-width: 29rem;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .section2 {
+    background-color: #ffffff; 
+  }
+
+  
+
+  
+  @media (max-width: 992px) {
+    .responsive-img {
+      max-width: 20rem; /* tamaño más chico en tablets */
+    }
+  }
+   
+
+
+  @media (max-width: 576px) {
+    .responsive-img {
+      max-width: 16rem; /* tamaño más chico en móviles */
+    }
+  }
+
+  
+ @media (max-width: 991px) {
+  .text-block {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    text-align: center !important;
+  }
+}
+
+  
+
+
+
+
+
+    @media (max-width: 591.98px) {
+            .navbar-brand {
+                display: none !important;
+            }}
+
+
+
+
+            .nosotros-box {
+  position: relative;
+  background-image: url('./assets/Imagen de WhatsApp 2025-09-04 a las 12.48.35_02a2a5d0.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 1.25rem;   /* equivalente aprox a 20px */
+  padding: 2rem;           /* espacio interno flexible */
+  text-align: center;
+  color: var(--bs-textos);
+  font-weight: bold;
+  max-width: 80%;          /* en lugar de 700px */
+  margin: 0 auto 2.5rem auto;
+  overflow: hidden;
+}
+
+.nosotros-box::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* shorthand de top, right, bottom, left: 0 */
+  border-radius: inherit;
+  background-color: rgba(217, 217, 217, 0.35);
+  z-index: 1;
+}
+
+.nosotros-box * {
+  position: relative;
+  z-index: 2;
+}
+
+
+    .nosotros-box p {
+      color: #000;
+      font-weight: normal;
+      margin: 0;
+    }
+.card-custom {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 1.5rem;
+  margin: 1rem;
+  overflow: hidden;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* overlay de la imagen */
+.card-custom .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(217, 217, 217, 0.2); /* gris translúcido */
+  z-index: 1;
+}
+
+/* texto encima del overlay */
+.card-custom .card-text {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.75); /* blanco translúcido */
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: justify;
+  color: #064f26;
+  font-weight: 600;
+  max-width: 95%;
+}
+
