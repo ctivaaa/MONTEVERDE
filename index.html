@@ -3,94 +3,67 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monteverde follajes</title>
+   <title>follajes monteverde</title>
+  <meta name="description" content="Monteverde Follajes ofrece follajes naturales de alta calidad en Colombia. Variedad, frescura y elegancia para tu espacio.">
+
   <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="index.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
   <link rel="shortcut icon" href="./assets/MONTE VERDE LOGO PNG 300 (1).png" type="image/x-icon">
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg">
-    <div class="container-fluid">
-      <!-- Logo -->
-      <a class="navbar-brand" href="#">
-        <img src="./assets/monteverde_logo_sin_fondo.png" alt="Logo" style="height: 3.5rem; margin-right: 0.5rem;">
-      </a>
-
-      <!-- Botón hamburguesa -->
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <!-- Menú -->
-      <div class="collapse navbar-collapse justify-content-center" id="menuNav">
-        <ul class="navbar-nav mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
-          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contacto">Comunícate con nosotros</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-<section class="container-fluid py-5" style="background-color: #f8f3ea;">
-  <div class="row align-items-center flex-column flex-lg-row">
+  <nav class="navbar navbar-expand-lg" >
+  <div class="container-fluid ">
     
-    <!-- Columna texto -->
-    <div class="col-lg-6 d-flex flex-column justify-content-center text-center text-lg-start text-block" 
-     style="padding-left: 12rem; padding-right: 3rem;">
-  
-  <h2 class="mb-4" 
-      style="color:#0c5029; 
-             font-size: clamp(2rem, 6vw, 4.4rem); 
-             line-height: 1.4; 
-             font-family: 'Cormorant Garamond', serif; 
-             font-weight: 500;">
-    El detalle que <br>
-    hace brillar <br>
-    cada flor
-  </h2>
+    <!-- Logo -->
+    <a class="navbar-brand mb-2" href="#">
+      <img src="./assets/monteverde_logo_sin_fondo.png" alt="Logo" style="height: 3.5rem;">
+    </a>
 
-  <a href="#catalogo" 
-     class="btn mx-auto mx-lg-0 d-inline-block" 
-     style="background-color:#6c7a3f; 
-            color:#fff; 
-            border-radius:0.3rem; 
-            padding:0.5rem 1rem; 
-            font-size: clamp(1rem, 3vw, 1.7rem); 
-            font-family: 'Playfair Display', serif; 
-            width: fit-content; 
-            min-width: max-content;">
-    Ver catálogo
-  </a>
-</div>
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
 
-   <div class="col-lg-6 p-0 d-flex justify-content-end justify-content-lg-end mt-4 mt-lg-0">
-      <img src="./assets/ramo.png" alt="Ramo de flores" 
-           class="img-fluid responsive-img">
+    <!-- Menú -->
+    <div class="collapse navbar-collapse justify-content-center" id="menuNav" style="text-align: center;">
+      <ul class="navbar-nav mb-2 mb-lg-0" style="font-family: Playfair Display; text-align: center;">
+        <li class="nav-item"><a class="nav-link" href="#productos"><b>Productos</b></a></li>
+        <li class="nav-item"><a class="nav-link" href="#nosotros"> <b>Nosotros</b></a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto"><b>Comunícate con nosotros</b></a></li>
+      </ul>
     </div>
 
   </div>
-</section>
+</nav>
+
+
+<section class="hero-section" id="inicio">
+    <div class="hero-content container">
+      <h2 class="fw-bold" style="font-size: 3rem;">NUESTRO COMPROMISO FLORECE EN EL CAMPO</h2>
+      <p class="lead" style="font-family: Cormoront Garamond;">Cada follaje refleja el amor y respeto por la tierra que nos inspira</p>
+      <a href="#catalogo" class="btn btn-success btn-lg" style="font-family: Cormoront Garamond;">Ver Catálogo</a>
+    </div>
+  </section>
+
 
 
 <section class="section2 container-fluid" style="padding: 1.5rem;">
   <h1 class="text-center mb-5" 
-      style="color:#0c5029; font-size:2rem; font-family: 'Cormorant Garamond', serif; font-weight:500;">
-    ¿Por qué nuestros follajes?
+      style="color:#0c5029; font-size:2rem; font-family: Monserrat, sans-serif; font-weight:520;">
+   <strong> ¿Por qué nuestros follajes? </strong>
   </h1>
   
-  <div class="row text-center text-md-start align-items-start justify-content-center">
+  <div class="row text-center text-md-start align-items-start justify-content-center" style="font-family: Cormoront Garamond;">
     
     <!-- Columna 1 -->
     <div class="col-md-4 d-flex flex-column align-items-center align-items-md-center mb-4">
-      <img src="./assets/line.png" alt="Frescura" class="icono-follaje mb-3">
+      <img src="./assets/line.png" alt="Frescura Monteverde" class="icono-follaje mb-3">
       <h4 style="font-weight:600; font-size:1.25rem; font-family: 'Cormorant Garamond', serif; ">Frescura</h4>
       <p class="mb-0" style="max-width: 90%; font-size:1rem; line-height:1.6; text-align: center;">
         Nuestros follajes se destacan por su naturaleza y durabilidad, manteniendo siempre un aspecto fresco que realza cualquier ambiente o decoración.
@@ -99,7 +72,7 @@
 
     <!-- Columna 2 -->
     <div class="col-md-4 d-flex flex-column align-items-center align-items-md-center mb-4">
-      <img src="./assets/star.png" alt="Volumen" class="icono-follaje mb-3">
+      <img src="./assets/star.png" alt="Volumen Monteverde" class="icono-follaje mb-3">
       <h4 style="font-weight:600; font-size:1.25rem; font-family: 'Cormorant Garamond', serif; "> <strong>Volumen</strong></h4>
       <p class="mb-0" style="max-width: 90%; font-size:1rem; line-height:1.6; text-align: center;">
         Cada pieza es un increíble elemento para aportar cuerpo y densidad, logrando composiciones con mayor presencia y equilibrio visual.
@@ -108,7 +81,7 @@
 
     <!-- Columna 3 -->
     <div class="col-md-4 d-flex flex-column align-items-center align-items-md-center mb-4">
-      <img src="./assets/floral-design.png" alt="Realce Floral" class="icono-follaje mb-3">
+      <img src="./assets/floral-design.png" alt="Realce Floral Monteverde" class="icono-follaje mb-3">
       <h4 style="font-weight:600; font-size:1.25rem; font-family: 'Cormorant Garamond', serif; "> <strong> Realce Floral </strong></h4>
       <p class="mb-0" style="max-width: 90%; font-size:1rem; line-height:1.6; text-align: center;">
         Nacidas para resaltar colores y texturas, nuestros follajes son el complemento perfecto que da elegancia y vida a tus arreglos.
@@ -118,12 +91,13 @@
   </div>
 </section>
 
+<section id="nosotros">
  <div class="container my-5">
 
     <!-- Nosotros -->
     <div class="nosotros-box" >
       <div style="background: rgba(217, 217, 217, 0.8); padding: 1rem; border-radius: 1rem; ">
-      <h3 style="font-family: Cormorant Garamond; font-size: 2rem;">NOSOTROS</h3>
+      <h3 style="font-family: Monserrat, sans-serif; font-size: 2rem;"> <b>NOSOTROS</b></h3>
       <p style="font-family: Playfair Display; font-size: 1rem;">
         Monte Verde cuenta con XX años de trayectoria, líder en el mercado y producción de especies de follajes.<br>
         Somos el toque final e infaltable de cada ramo.
@@ -131,80 +105,341 @@
       </div>
     </div>
 
-    <!-- Misión - Visión - Historia -->
+    <!-- Misión - Visión -->
     <div class="row text-center g-4" style="font-family: Cormorant Garamond; font-size: 1.2rem;" >
 
-       <div class="col-md-4">
-  <div class="icon">
-    <!-- Ícono -->
-    <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 24 24">
-	<g fill="none">
-		<path stroke="#9C9B5A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.95 16.264s-1.703 2.54-.707 3.535c.995.996 3.535-.707 3.535-.707" />
-		<path fill="#9C9B5A" fill-rule="evenodd" d="M20.506 3.536a1 1 0 0 1 .268.928l-.317 1.402a9 9 0 0 1-2.414 4.375l-4.644 4.644c1.027 1.272 1.36 2.48 1.1 3.632c-.271 1.2-1.16 2.086-1.712 2.637l-.06.06a1 1 0 0 1-1.564-.193L9.17 17.696a1 1 0 0 0-.15-.192l-2.57-2.568l-.76-.456l3.459-3.843l.007.005L13.8 6a9 9 0 0 1 4.376-2.414l1.402-.318a1 1 0 0 1 .928.269zM8.322 10.062c-.969-.565-1.9-.722-2.797-.52c-1.2.272-2.086 1.16-2.637 1.713l-.06.059a1 1 0 0 0 .193 1.564l1.796 1.078z" clip-rule="evenodd" />
-	</g>
-</svg>
-  </div>
-  <h5 class="card-title">Misión</h5>
+       <!-- Misión -->
+       <div class="col-xl-6 d-flex align-items-stretch">
+          <div class="w-100">
+            <div class="icon">
+              <!-- Ícono -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 24 24">
+                <g fill="none">
+                  <path stroke="#9C9B5A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.95 16.264s-1.703 2.54-.707 3.535c.995.996 3.535-.707 3.535-.707" />
+                  <path fill="#9C9B5A" fill-rule="evenodd" d="M20.506 3.536a1 1 0 0 1 .268.928l-.317 1.402a9 9 0 0 1-2.414 4.375l-4.644 4.644c1.027 1.272 1.36 2.48 1.1 3.632c-.271 1.2-1.16 2.086-1.712 2.637l-.06.06a1 1 0 0 1-1.564-.193L9.17 17.696a1 1 0 0 0-.15-.192l-2.57-2.568l-.76-.456l3.459-3.843l.007.005L13.8 6a9 9 0 0 1 4.376-2.414l1.402-.318a1 1 0 0 1 .928.269zM8.322 10.062c-.969-.565-1.9-.722-2.797-.52c-1.2.272-2.086 1.16-2.637 1.713l-.06.059a1 1 0 0 0 .193 1.564l1.796 1.078z" clip-rule="evenodd" />
+                </g>
+              </svg>
+            </div>
+            <h5 class="card-title">Misión</h5>
 
-  <div class="card-custom" style="background-image: url('./assets/persona1.jpg');">
-    <div class="overlay"></div>
-    <div class="card-text">
-      <p>
-        En Follajes Monte Verde cultivamos y comercializamos follajes de alta calidad, afianzados en la responsabilidad social y empresarial (RSE), con prácticas sostenibles respetando nuestros suelos, flora y fauna, generando así un entorno sano y confiable para nuestros colaboradores. Nos enfocamos en aportar soluciones innovadoras a empresas florales nacionales e internacionales, garantizando una total calidad y fiabilidad en productos seleccionados minuciosamente, cultivados en el campo colombiano con pasión, compromiso y honestidad. 
+            <div class="card-custom" style="background-image: url('./assets/persona1.jpg'); font-size: 1.3rem;">
+              <div class="overlay"></div>
+              <div class="card-text">
+                <p>
+                  En Follajes Monte Verde cultivamos y comercializamos follajes de alta calidad, afianzados en la responsabilidad social y empresarial (RSE), con prácticas sostenibles respetando nuestros suelos, flora y fauna, generando así un entorno sano y confiable para nuestros colaboradores. Nos enfocamos en aportar soluciones innovadoras a empresas florales nacionales e internacionales, garantizando una total calidad y fiabilidad en productos seleccionados minuciosamente, cultivados en el campo colombiano con pasión, compromiso y honestidad. 
+                </p>
+              </div>
+            </div>
+          </div>
+       </div>
+
+       <!-- Visión -->
+       <div class="col-xl-6 d-flex align-items-stretch">
+          <div class="w-100">
+            <div class="icon">
+              <!-- Ícono -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 48 48"><path fill="#9C9B5A" d="M41.56 26.13a1.25 1.25 0 0 0 1.57.81c.65-.21 1.02-.91.81-1.57l-.001-.003C43.85 25.1 38.841 10 23.999 10C9.16 10 4.15 25.1 4.062 25.368l-.001.002c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18a9 9 0 0 0 0 18"/></svg>
+            </div>
+            <h5 class="card-title">Visión</h5>
+
+            <div class="card-custom" style="background-image: url('./assets/persona2.jpg');">
+              <div class="overlay"></div>
+              <div class="card-text">
+                <p>
+                  Consolidarnos como una empresa líder en la producción y exportación de follajes de manera sostenible, reconocida nacional e internacionalmente por la transparencia de nuestros procesos, el compromiso con lo ambiental y lo social, generando oportunidades dignas para nuestro entorno del campo colombiano. Aspiramos un constante crecimiento apostándole a una propuesta responsable, impulsando el talento de  nuestro departamento de Cundinamarca, manteniendo nuestra principal característica de la calidad, esencia familiar y honestidad son los valores que nos identifican.
+                </p>
+              </div>
+            </div>
+          </div>
+       </div>
+    </div>
+
+    <!-- Historia abajo -->
+    <div class="row text-center g-4 mt-3" style="font-family: Cormorant Garamond; font-size: 1.2rem;">
+      <div class="col-xl-12">
+        <div class="icon">
+          <!-- Ícono -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 24 24"><path fill="#9C9B5A" d="M4 22V2h16v20zm7-11l2.5-1.5L16 11V4h-5z"/></svg>
+        </div>
+        <h5 class="card-title">Historia</h5>
+
+        <div class="card-custom" style="background-image: url('./assets/persona3.jpg');">
+          <div class="overlay"></div>
+          <div class="card-text">
+            <p>
+             La historia de Follajes Monte Verde S.A.S tiene sus raíces en el legado familiar. Hace más de 20 años, Isaías Otelo decidió incursionar en el negocio de los follajes en la zona de La Florida – Anolaima y Cachipay, región que hoy en día se ha consolidado como uno de los principales epicentros de esta economía en Colombia. En sus inicios, Isaías comercializaba sus productos a través de intermediarios locales, abriendo camino en una actividad que transformaría la vocación productiva de la región.
+             <br><br>
+             Seis años atrás, de la mano de su hijo Óscar y tras muchas conversaciones sobre el futuro de este negocio, surgió una pregunta clave: ¿por qué vender únicamente a intermediarios si podíamos ofrecer directamente nuestros follajes a las empresas del sector floricultor?
+             <br><br>
+             De esa reflexión nació la visión de crear una empresa sólida, capaz de llevar la frescura y calidad de los follajes directamente a los consumidores finales.
+             <br><br>
+             En 2020 se materializó esa visión con la creación de Follajes Monte Verde S.A.S, una compañía que hoy cuenta con más de 22 hectáreas cultivadas y 9 variedades de follajes, ofreciendo empleo directo e indirecto a más de 30 familias de la región.
+             <br><br>
+             Monte Verde se ha consolidado como una empresa que combina tradición, innovación y sostenibilidad, llevando la esencia verde de Colombia a nivel nacional e internacional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+ </div>
+</section>
+
+
+
+
+
+<section class="container-fluid" style="background-color: #fff; text-align: center; font-size: 1.2rem;" id="productos">
+
+  <div class="container py-5 productosDiv">
+    <h2 style=" font-size: 2.7rem; color: #2f4f3a; font-family: Monserrat, sans-serif;"> <b>Nuestros Productos</b></h2>
+
+    <!-- Carrusel Desktop (3 cards por slide) -->
+    <div id="carouselDesktop" class="carousel slide d-none d-lg-block" data-bs-ride="carousel" style="font-family: Playfair Display;">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="product-card">
+                <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+                <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+
+              </div>
+            </div>
+            <div class="col-lg-4">
+            <div class="product-card">
+                <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+                <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+              </div>
+
+            </div>
+            <div class="col-lg-4">
+              <div class="product-card">
+                <img src="assets/persona3.jpg" alt="follajes naturales Monteverde">
+                 <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="product-card">
+                <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+                  <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="product-card">
+                <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+                <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="product-card">
+                <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+                <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselDesktop" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselDesktop" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Carrusel Mobile (1 card por slide) --> 
+      <div id="carouselMobile" class="carousel slide d-block d-lg-none" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+
+      <!-- CARD 1 -->
+      <div class="carousel-item active">
+        <div class="product-card">
+          <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+          <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="carousel-item">
+        <div class="product-card">
+          <img src="assets/persona2.jpg" alt="follajes naturales Monteverde">
+
+          <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="carousel-item">
+        <div class="product-card">
+          <img src="assets/persona3.jpg" alt="follajes naturales Monteverde">
+          <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="carousel-item">
+        <div class="product-card">
+          <img src="assets/persona1.jpg" alt="follajes naturales Monteverde">
+          <div style="display: flex ;justify-content: center; align-items: center; height: 3rem; border-bottom: 1px solid #2f4f3a; color: #006633;"> <b>Titulo</b></div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 1: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 2: </b>descripcion</div>
+                 <div style="border-bottom: 1px solid #2f4f3a; height: 2rem; display: flex; align-items: center; justify-content: center;"> <b> Descripcion 3: </b>descripcion</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+  
+  
+
+</section>
+
+<!-- SECCIÓN FOLLAJES -->
+<section class="container my-5">
+  <div class="row align-items-center">
+    
+    <!-- Reel -->
+    <div class="col-md-6">
+      <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DMs2UwBp3y8/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:calc(100% - 2px);">
+      </blockquote>
+      <script async src="//www.instagram.com/embed.js"></script>
+    </div>
+
+    <!-- Texto -->
+    <div class="col-md-6 text-center">
+      <h2 style="font-family: 'Cormorant Garamond', serif; color:#0c5029; font-size:2rem;">
+        La frescura que transforma cada creación
+      </h2>
+      <p style="font-family: 'Playfair Display', serif; font-size:1.1rem; line-height:1.6;">
+       Nuestras variedades representan mucho más que verdes decorativos: son el equilibrio perfecto entre calidad, durabilidad y belleza natural. En Monte Verde cultivamos follajes que se adaptan a diferentes estilos y tendencias del mundo floral, brindando soporte, volumen y contraste a los arreglos más exigentes. <br>
+
+Cada tallo refleja el cuidado del campo, la dedicación de nuestros equipos y la experiencia adquirida a lo largo de los años. Desde la selección en el cultivo hasta la postcosecha, trabajamos para garantizar que nuestros follajes lleguen a su destino con frescura y en óptimas condiciones, listos para convertirse en la base y el detalle que hacen únicas las creaciones florales alrededor del mundo.
       </p>
     </div>
+
   </div>
+</section>
+
+
+
+
+
+
+
+<!-- Mini sección con imagen de fondo -->
+<section style="background-color: white;">
+<div class="mini-section">
+  <div class="overlay"></div>
+  <a href="https://wa.me/573106283805" target="_blank"><button class="btn-comprar" style="font-family: Playfair Display; font-size: 1.5rem;">Comprar ahora</button></a>
 </div>
+</section>
 
-
-      
-       <div class="col-md-4">
-  <div class="icon">
-    <!-- Ícono -->
-    <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 48 48"><path fill="#9C9B5A" d="M41.56 26.13a1.25 1.25 0 0 0 1.57.81c.65-.21 1.02-.91.81-1.57l-.001-.003C43.85 25.1 38.841 10 23.999 10C9.16 10 4.15 25.1 4.062 25.368l-.001.002c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18a9 9 0 0 0 0 18"/></svg>
+<section class="follajes-section" style="background-color: #fff;" id="contacto">
+  <div class="contenedor-titulo">
+    <h2 class="titulo" style="font-family: Monserrat, sans-serif;"> <strong>Nuestros follajes, el secreto de los floristas</strong></h2>
   </div>
-  <h5 class="card-title">Vision</h5>
 
-  <div class="card-custom" style="background-image: url('./assets/persona2.jpg');">
-    <div class="overlay"></div>
-    <div class="card-text">
-      <p>
-            Consolidarnos como una empresa líder en la producción y exportación de follajes de manera sostenible, reconocida nacional e internacionalmente por la transparencia de nuestros procesos, el compromiso con lo ambiental y lo social, generando oportunidades dignas para nuestro entorno del campo colombiano. Aspiramos un constante crecimiento apostándole a una propuesta responsable, impulsando el talento de  nuestro departamento de Cundinamarca, manteniendo nuestra principal característica de la calidad, esencia familiar y honestidad son los valores que nos identifican.
-      </p>
+  <div class="contenedor-principal">
+    <!-- MAPA -->
+    <div class="mapa">
+    
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3975.927866025251!2d-74.43685272416342!3d4.7823942409421685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNMKwNDYnNTYuNiJOIDc0wrAyNicwMy40Ilc!5e0!3m2!1ses!2sco!4v1758489872792!5m2!1ses!2sco"  allowfullscreen="" loading="lazy" ></iframe>
+    </div>
+ <div class="contacto" style="font-family: Cormoront Garamond;">
+      <ul class="lista-contacto">
+        <li>
+          <a href="https://wa.me/573106283805" target="_blank" style="text-decoration:none; color: #2f4f3a;">
+            <img src="assets/whatsapp.png" alt="Whatsapp monteverde"> Whatsapp
+          </a>
+        </li>
+        <li>
+          <a href="mailto:tuemail@gmail.com"  style="text-decoration:none; color: #2f4f3a;" >
+            <img src="assets/envelope.png" alt="Gmail monteverde"> Gmail
+          </a>
+        </li>
+        <li>
+          <a href="https://maps.google.com?q=Via+la+Florida,+Cundinamarca" target="_blank"  style="text-decoration:none; color: #2f4f3a;">
+            <img src="assets/pin.png" alt="Ubicación monteverde"> Ubicación
+          </a>
+        </li>
+        <li>
+          <a href="tel:+573106283805"  style="text-decoration:none; color: #2f4f3a;">
+            <img src="assets/phone.png" alt="Celular monteverde"> Celular
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/monteverde_foliages?igsh=dWcwd3VybXIycHpv" target="_blank"  style="text-decoration:none; color: #2f4f3a;">
+            <img src="assets/facebook-app-symbol.png" alt="Facebook monteverde"> Facebook
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/monteverde_foliages?igsh=dWcwd3VybXIycHpv" target="_blank"  style="text-decoration:none; color: #2f4f3a;">
+            <img src="assets/instagram.png" alt="Facebook monteverde"> Instagram
+          </a>
+        </li>
+      </ul>
     </div>
   </div>
-</div>
+</section>
 
-<div class="col-md-4">
-  <div class="icon">
-    <!-- Ícono -->
-    <svg xmlns="http://www.w3.org/2000/svg" width="3.5rem" height="3.5rem" viewBox="0 0 24 24"><path fill="#9C9B5A" d="M4 22V2h16v20zm7-11l2.5-1.5L16 11V4h-5z"/></svg>
+<footer class="footer">
+  <div class="footer-content">
+    <!-- Logo -->
+    <img src="assets/monteverde_logo_sin_fondo.png" alt="Monteverde Logo" class="footer-logo">
+    
+    <!-- Texto -->
+    <p>Copyright © 2025 MONTEVERDE. Todos los derechos reservados.</p>
   </div>
-  <h5 class="card-title">Historia</h5>
-
-  <div class="card-custom" style="background-image: url('./assets/persona3.jpg');">
-    <div class="overlay"></div>
-    <div class="card-text">
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem debitis rerum, temporibus odio reprehenderit maiores ratione tempora incidunt impedit excepturi voluptates rem beatae, veritatis doloribus laboriosam ipsa, possimus asperiores nemo perferendis ad explicabo eveniet inventore assumenda. At dignissimos adipisci quam suscipit sequi quae id ab sit provident, voluptatum consequatur nemo assumenda, esse est. Quidem iste ea corporis quas, perferendis ad consequuntur labore aperiam eius ut placeat odio deserunt incidunt quo!
-      </p>
-    </div>
-  </div>
-</div>
- 
-
-  </div>
-
-
-
-
-
-
-
-
-
-
-
+</footer>
 
 
 
