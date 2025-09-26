@@ -351,3 +351,38 @@ body {
       position: relative;
       z-index: 2; /* para que quede por encima del overlay */
     }
+    .card-box {
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card-box .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6); /* Overlay oscuro */
+    border-radius: 10px;
+  }
+
+  .card-box .content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .card-box h4 {
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+  }
+
+  .card-box p {
+    margin: 0 auto;
+    max-width: 800px;
+    font-size: 1.1rem;
+  }
